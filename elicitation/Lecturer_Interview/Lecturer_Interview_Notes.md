@@ -8,7 +8,7 @@
 - **Interview Date:** 23 November 2026
 - **Interview Method:** Face-to-face Interview
 
-## 2. Interview Questions and Sample Responses
+## 2. Interview Questions and Responses
 
 ### Question 1
 **How do students usually arrange consultation appointments with you?**
